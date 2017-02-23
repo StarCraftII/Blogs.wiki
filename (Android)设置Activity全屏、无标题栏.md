@@ -1,8 +1,13 @@
 Welcome to the Blogs wiki!
+
 设置Activity全屏、无标题栏（代码实现）
+
 requestWindowFeature(Window.FEATURE_NO_TITLE);
+
 getWindow().setFlags(WindowManager.LayoutParams.FLAG_FULLSCREEN,WindowManager.LayoutParams.FLAG_FULLSCREEN);
+
 设置Activity全屏、无标题栏（XML实现、Theme）
+
    <style name="AppTheme" parent="AppBaseTheme">
         <!-- All customizations that are NOT specific to a particular API-level can go here. -->
         <!-- 设置无标题 -->
